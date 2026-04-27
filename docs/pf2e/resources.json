@@ -1,0 +1,130 @@
+{
+  "resources": [
+    {
+      "id": "azarketi__aaws_",
+      "name": "Azarketi",
+      "path": "resources/ancestry_azarketi_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "gill_hook__aaws_",
+      "name": "Gill Hook",
+      "path": "resources/weapon_gill_hook_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_drag_down__aaws_",
+      "name": "Drag Down",
+      "path": "resources/feat_drag_down_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "river_azarketi__aaws_",
+      "name": "River Azarketi",
+      "path": "resources/heritage_river_azarketi_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_riptide__aaws_",
+      "name": "Riptide",
+      "path": "resources/feat_riptide_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_cynical__aaws_",
+      "name": "Cynical",
+      "path": "resources/feat_cynical_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "boarding_axe__aaws_",
+      "name": "Boarding Axe",
+      "path": "resources/weapon_boarding_axe_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:41.072089+00:00"
+    },
+    {
+      "id": "feat_perfect_dive__aaws_",
+      "name": "Perfect Dive",
+      "path": "resources/feat_perfect_dive_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_aboleth_transmutation__aaws_",
+      "name": "Aboleth Transmutation",
+      "path": "resources/feat_aboleth_transmutation_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "thalassic_azarketi__aaws_",
+      "name": "Thalassic Azarketi",
+      "path": "resources/heritage_thalassic_azarketi_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_surface_skimmer__aaws_",
+      "name": "Surface Skimmer",
+      "path": "resources/feat_surface_skimmer_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_replenishing_hydration__aaws_",
+      "name": "Replenishing Hydration",
+      "path": "resources/feat_replenishing_hydration_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "ancient_scale_azarketi__aaws_",
+      "name": "Ancient Scale Azarketi",
+      "path": "resources/heritage_ancient_scale_azarketi_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "aaws",
+      "name": "source_aaws",
+      "path": "resources/source_source_aaws.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "feat_alghollthu_bound__aaws_",
+      "name": "Alghollthu Bound",
+      "path": "resources/feat_alghollthu_bound_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "mistbreath_azarketi__aaws_",
+      "name": "Mistbreath Azarketi",
+      "path": "resources/heritage_mistbreath_azarketi_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_azarketi_lore__aaws_",
+      "name": "Azarketi Lore",
+      "path": "resources/feat_azarketi_lore_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_azarketi_weapon_familiarity__aaws_",
+      "name": "Azarketi Weapon Familiarity",
+      "path": "resources/feat_azarketi_weapon_familiarity_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "benthic_azarketi__aaws_",
+      "name": "Benthic Azarketi",
+      "path": "resources/heritage_benthic_azarketi_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:56.849999"
+    },
+    {
+      "id": "feat_azarketi_weapon_aptitude__aaws_",
+      "name": "Azarketi Weapon Aptitude",
+      "path": "resources/feat_azarketi_weapon_aptitude_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    },
+    {
+      "id": "feat_azarketi_weapon_expertise__aaws_",
+      "name": "Azarketi Weapon Expertise",
+      "path": "resources/feat_azarketi_weapon_expertise_aaws.rpg",
+      "updated_at": "2026-04-20T18:19:21.487806+00:00"
+    }
+  ]
+}

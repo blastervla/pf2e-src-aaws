@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-aaws",
+    "title": "PF2e Source: Azarketi Ancestry Web Supplement",
+    "description": "PF2e content pack for source Azarketi Ancestry Web Supplement.",
+    "sources": [
+      "aaws"
+    ]
+  },
+  "counts": {
+    "resource_instances": 20,
+    "source_instances": 1
+  }
+}
